@@ -15,7 +15,10 @@ Every spec has the same sections: Summary, Decisions for the owner, Behaviour, L
 
 | Spec | Issue | Status |
 |---|---|---|
-| _None published yet. Drafts for alternative readings (#17), `<time>` elements (#15), time ranges (#11) and settings (#20) are in progress._ | | |
+| [Alternative readings](Spec:-Alternative-readings) | [#17](https://github.com/waviisoft/zoneshift/issues/17) | Draft |
+| [Time elements](Spec:-Time-elements) | [#15](https://github.com/waviisoft/zoneshift/issues/15) | Draft |
+| [Time ranges](Spec:-Time-ranges) | [#11](https://github.com/waviisoft/zoneshift/issues/11) | Draft |
+| [Settings](Spec:-Settings) | [#20](https://github.com/waviisoft/zoneshift/issues/20) | Draft |
 
 ## Built without a spec page
 
